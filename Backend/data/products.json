@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "name": "Laptop Dell XPS 13",
+    "category": "Laptop",
+    "price": 2500,
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=300",
+    "stock": 5
+  },
+  {
+    "id": 2,
+    "name": "iPhone 14",
+    "category": "Phone",
+    "price": 1200,
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=300",
+    "stock": 10
+  },
+  {
+    "id": 3,
+    "name": "Samsung Galaxy S23",
+    "category": "Phone",
+    "price": 1100,
+    "image": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=300",
+    "stock": 8
+  },
+  {
+    "id": 4,
+    "name": "MacBook Pro",
+    "category": "Laptop",
+    "price": 3000,
+    "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=300",
+    "stock": 3
+  },
+  {
+    "id": 5,
+    "name": "bộ pc",
+    "category": "pc",
+    "price": 36000000,
+    "image": "https://i.ytimg.com/vi/V5iQo1BexZw/maxresdefault.jpg",
+    "stock": 36
+  },
+  {
+    "id": 6,
+    "name": "quạt",
+    "category": "quạt",
+    "price": 300000,
+    "image": "https://product.hstatic.net/1000404593/product/bx1212-02_5997fb18ee2e4d589a5dc68c8816f6c8_master.jpg",
+    "stock": 100
+  },
+  {
+    "id": 7,
+    "name": "Quạt bàn Senko BX1212 47w - Nút nhấn",
+    "category": "quạt",
+    "price": 100000,
+    "image": "data:image/jpeg;base64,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",
+    "stock": 100
+  },
+  {
+    "id": 8,
+    "name": "Quạt bàn Senko B102 28w - Nút nhấn",
+    "category": "quạt",
+    "price": 120000,
+    "image": "https://product.hstatic.net/1000404593/product/b102-01_2c5df28137794ecfa46a847d676ee8cc_master.jpg",
+    "stock": 200
+  },
+  {
+    "id": 9,
+    "name": "Quạt bàn Senko B1213 40W - Nút vặn",
+    "category": "quạt",
+    "price": 300000,
+    "image": "https://product.hstatic.net/1000404593/product/b1213-02__1__cd927026ddb341239ce3bc0a81fe9ec7_master.jpg",
+    "stock": 1000
+  },
+  {
+    "id": 10,
+    "name": "QUẠT BÀN CHING HAI HD601",
+    "category": "quạt",
+    "price": 50000,
+    "image": "https://product.hstatic.net/1000404593/product/quat-ban-ching-hai-hd-601_6ce1f0867960429591bbf59e789fe231_master.jpg",
+    "stock": 200
+  },
+  {
+    "id": 11,
+    "name": "Quạt trần Điện cơ 91 QT-1400 Xanh 3 cánh sắt, hộp số",
+    "category": "quạt",
+    "price": 500000,
+    "image": "https://bizweb.dktcdn.net/100/431/060/products/quat-tran-dien-co-91-1400-canh-sat.jpg?v=1725529017440",
+    "stock": 100
+  }
+]
